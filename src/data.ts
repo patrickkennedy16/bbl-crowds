@@ -39,5 +39,15 @@ export const venues = [
 {name:"Junction Oval",matches:2,average:3484.50,total:6969},
 {name:"Alice Springs",matches:2,average:2481.50,total:4963}
 ];
+export const teams = [
+{name:"Melbourne Stars",appearances:171,total:3801879,average:22233.21},
+{name:"Adelaide Strikers",appearances:166,total:3462483,average:20858.33},
+{name:"Perth Scorchers",appearances:178,total:3632908,average:20409.60},
+{name:"Melbourne Renegades",appearances:161,total:3217506,average:19984.51},
+{name:"Sydney Sixers",appearances:179,total:3482271,average:19454.03},
+{name:"Brisbane Heat",appearances:167,total:3219495,average:19278.41},
+{name:"Sydney Thunder",appearances:167,total:2728043,average:16335.59},
+{name:"Hobart Hurricanes",appearances:168,total:2492824,average:14838.24}
+];
 export const audit = { records:684, seasons:15, venues:21, announced:679, recordedPositive:677, abandoned:5, closedDoors:2, total:13024623, averageAll:19182.07 };
 export const recordCrowd = { attendance:80883,season:"BBL|05",date:"2 Jan 2016",home:"Melbourne Stars",away:"Melbourne Renegades",venue:"MCG" };
