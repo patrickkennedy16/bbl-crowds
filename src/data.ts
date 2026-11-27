@@ -9,8 +9,8 @@ export const seasons: Season[] = [
 {season:"BBL|07",number:7,matches:43,announced:43,total:1140835,average:26531,covid:false},
 {season:"BBL|08",number:8,matches:59,announced:59,total:1212696,average:20554,covid:false},
 {season:"BBL|09",number:9,matches:61,announced:61,total:1129665,average:18519,covid:false},
-{season:"BBL|10",number:10,matches:61,announced:61,total:540231,average:8856,covid:true},
-{season:"BBL|11",number:11,matches:61,announced:61,total:443274,average:7267,covid:true},
+{season:"BBL|10",number:10,matches:61,announced:60,total:540231,average:9004,covid:true},
+{season:"BBL|11",number:11,matches:61,announced:60,total:443274,average:7388,covid:true},
 {season:"BBL|12",number:12,matches:61,announced:61,total:1019892,average:16720,covid:false},
 {season:"BBL|13",number:13,matches:44,announced:41,total:881701,average:21505,covid:false},
 {season:"BBL|14",number:14,matches:44,announced:42,total:958664,average:22825,covid:false},
@@ -39,5 +39,5 @@ export const venues = [
 {name:"Junction Oval",matches:1,average:3697,total:3697},
 {name:"Alice Springs",matches:2,average:2482,total:4963}
 ];
-export const audit = { records:684, seasons:15, venues:21, recorded:677, abandoned:5, closedDoors:2, total:13024623, averageAll:19182 };
+export const audit = { records:684, seasons:15, venues:21, recorded:677, abandoned:5, closedDoors:2, total:13024623, averageAll:19239 };
 export const recordCrowd = { attendance:80883,season:"BBL|05",date:"2 Jan 2016",home:"Melbourne Stars",away:"Melbourne Renegades",venue:"MCG" };
