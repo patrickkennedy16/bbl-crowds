@@ -18,9 +18,9 @@ export const seasons: Season[] = [
 ];
 export const venues = [
 {name:"Perth Stadium",matches:42,average:33494,total:1406737},
-{name:"Adelaide Oval",matches:68,average:29038,total:1974610},
+{name:"Adelaide Oval",matches:68,average:29472,total:1974610},
 {name:"MCG",matches:62,average:28614,total:1774067},
-{name:"Gabba",matches:60,average:25330,total:1519776},
+{name:"Gabba",matches:60,average:25759,total:1519776},
 {name:"SCG",matches:64,average:22419,total:1434794},
 {name:"Docklands",matches:57,average:21612,total:1231908},
 {name:"WACA",matches:36,average:18208,total:655490},
