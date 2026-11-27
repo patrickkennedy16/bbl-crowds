@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import type { ReactNode } from "react";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, AreaChart, Area } from "recharts";
 import { Activity, ArrowUpRight, CalendarDays, ChevronDown, Database, MapPin, Trophy, Users } from "lucide-react";
 import { seasons, venues, audit, recordCrowd } from "./data";
@@ -36,4 +37,4 @@ export default function App(){
   </main>
  </div>
 }
-function Kpi({label,value,detail,icon}:{label:string,value:string,detail:string,icon:React.ReactNode}){return <div className="panel kpi"><div className="kpi-top"><span>{label}</span><div className="kpi-icon">{icon}</div></div><div className="kpi-value">{value}</div><div className="kpi-detail">{detail}</div></div>}
+function Kpi({label,value,detail,icon}:{label:string,value:string,detail:string,icon:ReactNode}){return <div className="panel kpi"><div className="kpi-top"><span>{label}</span><div className="kpi-icon">{icon}</div></div><div className="kpi-value">{value}</div><div className="kpi-detail">{detail}</div></div>}
