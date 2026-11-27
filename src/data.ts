@@ -42,7 +42,7 @@ export const venues = [
 export const teams = [
 {name:"Melbourne Stars",appearances:171,total:3801879,average:22233.21},
 {name:"Adelaide Strikers",appearances:166,total:3462483,average:20858.33},
-{name:"Perth Scorchers",appearances:178,total:3632908,average:20409.60},
+{name:"Perth Scorchers",appearances:179,total:3644745,average:20361.70},
 {name:"Melbourne Renegades",appearances:161,total:3217506,average:19984.51},
 {name:"Sydney Sixers",appearances:179,total:3482271,average:19454.03},
 {name:"Brisbane Heat",appearances:167,total:3219495,average:19278.41},
