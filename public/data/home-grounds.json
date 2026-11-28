@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "title": "BBL historical home-ground reference",
+  "coverage": {
+    "firstSeason": "BBL|01",
+    "lastSeason": "BBL|15",
+    "seasons": 15
+  },
+  "classificationPolicy": {
+    "home": "The match venue is a verified home ground for the designated home team in that season.",
+    "away": "The match venue is a verified home ground for the designated away team in that season.",
+    "neutral": "The venue is independently verified as neutral for the fixture, or is neither team's home ground after secondary-ground review.",
+    "review": "The venue is a known BBL ground but its franchise/season relationship is not yet verified.",
+    "unclassified": "Insufficient evidence to assign a venue relationship."
+  },
+  "franchises": [
+    {
+      "team": "Adelaide Strikers",
+      "primary": [
+        {
+          "venue": "Adelaide Oval",
+          "from": "BBL|01",
+          "to": "BBL|15",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://www.austadiums.com/sport/teams/adelaide-strikers",
+            "https://www.austadiums.com/sport/comp/bbl/stadiums"
+          ]
+        }
+      ]
+    },
+    {
+      "team": "Brisbane Heat",
+      "primary": [
+        {
+          "venue": "Gabba",
+          "from": "BBL|01",
+          "to": "BBL|15",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://www.austadiums.com/sport/teams/brisbane-heat",
+            "https://www.austadiums.com/sport/comp/bbl/stadiums"
+          ]
+        }
+      ]
+    },
+    {
+      "team": "Hobart Hurricanes",
+      "primary": [
+        {
+          "venue": "Bellerive Oval",
+          "from": "BBL|01",
+          "to": "BBL|15",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://www.austadiums.com/sport/teams/hobart-hurricanes",
+            "https://www.austadiums.com/sport/comp/bbl/stadiums"
+          ]
+        }
+      ]
+    },
+    {
+      "team": "Melbourne Renegades",
+      "primary": [
+        {
+          "venue": "Docklands",
+          "from": "BBL|01",
+          "to": "BBL|15",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://www.austadiums.com/sport/teams/melbourne-renegades",
+            "https://www.austadiums.com/sport/comp/bbl/stadiums"
+          ]
+        }
+      ]
+    },
+    {
+      "team": "Melbourne Stars",
+      "primary": [
+        {
+          "venue": "MCG",
+          "from": "BBL|01",
+          "to": "BBL|15",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://www.austadiums.com/sport/teams/melbourne-stars",
+            "https://www.austadiums.com/sport/comp/bbl/stadiums"
+          ]
+        }
+      ]
+    },
+    {
+      "team": "Perth Scorchers",
+      "primary": [
+        {
+          "venue": "WACA",
+          "from": "BBL|01",
+          "to": "BBL|06",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://en.wikipedia.org/wiki/Big_Bash_League"
+          ]
+        },
+        {
+          "venue": "WACA",
+          "from": "BBL|07",
+          "to": "BBL|07",
+          "confidence": "medium",
+          "status": "review",
+          "evidence": [
+            "https://en.wikipedia.org/wiki/Big_Bash_League"
+          ],
+          "notes": "Transition season: WACA remained in use early in the season; Perth Stadium opened for BBL use during BBL|07."
+        },
+        {
+          "venue": "Perth Stadium",
+          "from": "BBL|07",
+          "to": "BBL|15",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://en.wikipedia.org/wiki/Big_Bash_League",
+            "https://www.austadiums.com/sport/teams/perth-scorchers"
+          ]
+        }
+      ]
+    },
+    {
+      "team": "Sydney Sixers",
+      "primary": [
+        {
+          "venue": "SCG",
+          "from": "BBL|01",
+          "to": "BBL|15",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://www.austadiums.com/sport/teams/sydney-sixers",
+            "https://www.austadiums.com/sport/comp/bbl/stadiums"
+          ]
+        }
+      ]
+    },
+    {
+      "team": "Sydney Thunder",
+      "primary": [
+        {
+          "venue": "Stadium Australia",
+          "from": "BBL|01",
+          "to": "BBL|04",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://en.wikipedia.org/wiki/Big_Bash_League"
+          ]
+        },
+        {
+          "venue": "Sydney Showground",
+          "from": "BBL|05",
+          "to": "BBL|15",
+          "confidence": "high",
+          "status": "verified",
+          "evidence": [
+            "https://en.wikipedia.org/wiki/Big_Bash_League",
+            "https://www.austadiums.com/sport/teams/sydney-thunder"
+          ]
+        }
+      ]
+    }
+  ],
+  "secondaryGroundReview": [
+    {
+      "venue": "Carrara",
+      "possibleTeams": [
+        "Brisbane Heat",
+        "Melbourne Stars"
+      ],
+      "seasons": [
+        "BBL|09",
+        "BBL|10",
+        "BBL|11",
+        "BBL|12"
+      ],
+      "status": "review",
+      "reason": "Hosted matches associated with both franchises; COVID-era hub/relocation status must be distinguished from true home designation."
+    },
+    {
+      "venue": "Cairns",
+      "possibleTeams": [
+        "Brisbane Heat"
+      ],
+      "seasons": [
+        "BBL|12"
+      ],
+      "status": "review"
+    },
+    {
+      "venue": "Coffs Harbour",
+      "possibleTeams": [
+        "Sydney Sixers"
+      ],
+      "seasons": [
+        "BBL|10",
+        "BBL|11",
+        "BBL|12",
+        "BBL|13",
+        "BBL|14"
+      ],
+      "status": "review"
+    },
+    {
+      "venue": "Geelong",
+      "possibleTeams": [
+        "Melbourne Renegades"
+      ],
+      "seasons": [
+        "BBL|07",
+        "BBL|08",
+        "BBL|09",
+        "BBL|10",
+        "BBL|11",
+        "BBL|12",
+        "BBL|13"
+      ],
+      "status": "review"
+    },
+    {
+      "venue": "Junction Oval",
+      "possibleTeams": [
+        "Melbourne Stars"
+      ],
+      "seasons": [
+        "BBL|12",
+        "BBL|13"
+      ],
+      "status": "review"
+    },
+    {
+      "venue": "Launceston",
+      "possibleTeams": [
+        "Hobart Hurricanes"
+      ],
+      "seasons": [
+        "BBL|07",
+        "BBL|08",
+        "BBL|09",
+        "BBL|10",
+        "BBL|11",
+        "BBL|12",
+        "BBL|13"
+      ],
+      "status": "review"
+    },
+    {
+      "venue": "Manuka Oval",
+      "possibleTeams": [
+        "Sydney Thunder"
+      ],
+      "seasons": [
+        "BBL|04",
+        "BBL|05",
+        "BBL|06",
+        "BBL|07",
+        "BBL|08",
+        "BBL|09",
+        "BBL|10",
+        "BBL|11",
+        "BBL|12",
+        "BBL|13",
+        "BBL|14",
+        "BBL|15"
+      ],
+      "status": "review",
+      "reason": "Used as Thunder home venue in some seasons and as a neutral/COVID hub venue in others."
+    },
+    {
+      "venue": "Moe",
+      "possibleTeams": [
+        "Melbourne Stars"
+      ],
+      "seasons": [
+        "BBL|07",
+        "BBL|08",
+        "BBL|09"
+      ],
+      "status": "review"
+    },
+    {
+      "venue": "Alice Springs",
+      "possibleTeams": [
+        "Hobart Hurricanes",
+        "Adelaide Strikers"
+      ],
+      "seasons": [
+        "BBL|07",
+        "BBL|08",
+        "BBL|09"
+      ],
+      "status": "review"
+    },
+    {
+      "venue": "Albury",
+      "possibleTeams": [
+        "Sydney Thunder",
+        "Melbourne Stars"
+      ],
+      "seasons": [
+        "BBL|12",
+        "BBL|13"
+      ],
+      "status": "review"
+    },
+    {
+      "venue": "North Sydney",
+      "possibleTeams": [
+        "Sydney Sixers"
+      ],
+      "seasons": [
+        "BBL|12",
+        "BBL|13"
+      ],
+      "status": "review"
+    }
+  ],
+  "explicitNeutralFixtures": [
+    {
+      "id": "BBL|04-20150128-GF",
+      "venue": "Manuka Oval",
+      "date": "2015-01-28",
+      "status": "verified",
+      "confidence": "high",
+      "reason": "User-confirmed neutral Grand Final; Manuka used because major grounds were being prepared for the 2015 Cricket World Cup."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Austadiums — BBL teams",
+      "url": "https://www.austadiums.com/sport/comp/bbl/teams",
+      "use": "Current franchise home-stadium references."
+    },
+    {
+      "name": "Austadiums — BBL stadiums",
+      "url": "https://www.austadiums.com/sport/comp/bbl/stadiums",
+      "use": "Competition-wide stadium and franchise association reference."
+    },
+    {
+      "name": "Austadiums — individual franchise profiles",
+      "url": "https://www.austadiums.com/sport/teams",
+      "use": "Team home-venue listings and historical fixture filtering."
+    },
+    {
+      "name": "Big Bash League — grounds history",
+      "url": "https://en.wikipedia.org/wiki/Big_Bash_League",
+      "use": "Historical changes: Thunder move from Stadium Australia after 2014–15; Perth transition from WACA to Perth Stadium; neutral 2014–15 final."
+    },
+    {
+      "name": "List of Big Bash League venues",
+      "url": "https://en.wikipedia.org/wiki/List_of_Big_Bash_League_venues",
+      "use": "Secondary-ground inventory and first/last BBL usage."
+    }
+  ],
+  "notes": [
+    "This is the first researched baseline, not a claim that all secondary venues have been resolved.",
+    "The primary-ground records are suitable for high-confidence classification where venue and season match exactly.",
+    "Secondary grounds remain in the review queue until fixture-level evidence establishes whether they were designated home venues, neutral hubs, or one-off event locations.",
+    "COVID-affected BBL|10 and BBL|11 require special treatment: designated home/away labels may not reflect a team's actual home-city venue.",
+    "A venue can be home to more than one franchise in the same city; the Melbourne MCG/Docklands split must be respected."
+  ]
+}
