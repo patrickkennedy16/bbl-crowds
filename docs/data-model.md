@@ -43,6 +43,25 @@ The source's designated Home and Away teams are preserved. They do not, by thems
 
 The BBL|04 Grand Final (28 January 2015, Perth Scorchers vs Sydney Sixers at Manuka) is explicitly marked neutral based on the user's confirmation. Other matches remain unclassified until a historically verified home-ground reference is established. Do not infer venue relationship solely from the Home/Away columns.
 
+## Historical home-ground reference
+The season-by-season reference is maintained in `public/data/home-grounds.json` and loaded alongside the match archive. It covers BBL|01–BBL|15 and separates:
+- verified primary home grounds by franchise and season range;
+- secondary-ground candidates requiring fixture-level review;
+- explicit neutral fixtures; and
+- evidence URLs and confidence/status notes.
+
+The first verified baseline records Adelaide Oval (Strikers), the Gabba (Heat), Bellerive Oval (Hurricanes), Docklands (Renegades), the MCG (Stars), SCG (Sixers), and the Thunder's Stadium Australia → Sydney Showground transition. Perth is recorded as WACA through BBL|06, with BBL|07 flagged as a transition season and Perth Stadium from BBL|07 onward. The BBL|04 Grand Final at Manuka remains explicitly neutral.
+
+The UI assigns **Home ground** or **Away ground** only when the fixture venue matches a verified primary ground for the relevant team and season. The secondary venue inventory (including Manuka, Geelong, Launceston, Coffs Harbour, Carrara, Alice Springs, Moe, Junction Oval, North Sydney, Albury and Cairns) is deliberately left in **Review required** until the historical fixture context establishes whether it was a designated home venue, a temporary relocation, or a neutral/COVID hub. Unresolved does not mean neutral.
+
+Research references:
+- [Austadiums BBL teams](https://www.austadiums.com/sport/comp/bbl/teams) and [BBL stadiums](https://www.austadiums.com/sport/comp/bbl/stadiums) for franchise/ground associations.
+- [Austadiums franchise profiles](https://www.austadiums.com/sport/teams) for team venue listings and fixture history.
+- [Big Bash League grounds history](https://en.wikipedia.org/wiki/Big_Bash_League) for the Thunder and Perth ground transitions and the neutral 2014–15 final.
+- [List of BBL venues](https://en.wikipedia.org/wiki/List_of_Big_Bash_League_venues) for the secondary-ground inventory.
+
+These sources establish a useful baseline, but not every historical secondary venue designation. COVID-affected BBL|10 and BBL|11 require particular care because designated home/away teams could play away from their home city.
+
 ## Current audit
 - 684 match rows
 - 15 seasons
