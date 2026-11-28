@@ -15,7 +15,8 @@ const compact=(n:number)=>n>=1000000?(n/1000000).toFixed(1)+"m":n>=1000?(n/1000)
 export default function App(){
  const [mode,setMode]=useState<Mode>("standard");
  const [section,setSection]=useState("Overview");
- const [matches,setMatches]=useState<Match[]>([]);\n const [loading,setLoading]=useState(true);
+ const [matches,setMatches]=useState<Match[]>([]);
+ const [loading,setLoading]=useState(true);
  const [loadError,setLoadError]=useState("");
  const [query,setQuery]=useState("");
  const [seasonFilter,setSeasonFilter]=useState("All seasons");
