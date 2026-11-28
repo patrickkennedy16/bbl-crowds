@@ -50,3 +50,12 @@ The BBL|04 Grand Final (28 January 2015, Perth Scorchers vs Sydney Sixers at Man
 - 677 positive crowd values
 - 2 genuine zero-crowd matches
 - 5 abandoned matches with no announced crowd
+
+## Derived attendance insights
+The Insights view calculates comparisons directly from the filtered match archive:
+- Day-of-week averages use the local calendar weekday from each match date.
+- Weekend means Saturday and Sunday; weekdays means Monday to Friday.
+- Finals are identified by the source match type value `Finals`; all other match types are grouped as regular season.
+- Every average uses matches with non-null attendance. Genuine closed-door zeroes remain in the denominator; abandoned/no-announced-crowd matches do not.
+- The Standard / All seasons / COVID-only selector applies to these comparisons.
+- These are descriptive summaries only. They do not establish that a particular day or match type caused a crowd difference.
