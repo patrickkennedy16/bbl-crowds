@@ -2,7 +2,7 @@ import fs from "node:fs";
 import zlib from "node:zlib";
 
 const file = "public/data/matches.json.gz";
-const payload = JSON.parse(zlib.gunzipSync(fs.readFileSync(file, "utf8")));
+const payload = JSON.parse(zlib.gunzipSync(fs.readFileSync(file)));
 const { fields, rows } = payload;
 const index = Object.fromEntries(fields.map((field, i) => [field, i]));
 const count = (status) => rows.filter((row) => row[index.attendance_status] === status).length;
