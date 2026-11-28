@@ -15,13 +15,12 @@ const compact=(n:number)=>n>=1000000?(n/1000000).toFixed(1)+"m":n>=1000?(n/1000)
 export default function App(){
  const [mode,setMode]=useState<Mode>("standard");
  const [section,setSection]=useState("Overview");
- const [matches,setMatches]=useState<Match[]>([]);\n const [homeGrounds,setHomeGrounds]=useState<HomeGroundDB|null>(null);
- const [loading,setLoading]=useState(true);
+ const [matches,setMatches]=useState<Match[]>([]);\n const [loading,setLoading]=useState(true);
  const [loadError,setLoadError]=useState("");
  const [query,setQuery]=useState("");
  const [seasonFilter,setSeasonFilter]=useState("All seasons");
  const [statusFilter,setStatusFilter]=useState("all");
- useEffect(()=>{let active=true;Promise.all([fetch("/data/matches.json.gz").then(r=>{if(!r.ok||!r.body)throw new Error("Could not load the match dataset.");return new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json();}),fetch("/data/home-grounds.json").then(r=>{if(!r.ok)throw new Error("Could not load the home-ground reference.");return r.json() as Promise<HomeGroundDB>;})]).then(([payload,db])=>{if(!active)return;setHomeGrounds(db);const unpacked=(payload.rows as unknown[][]).map(row=>{const match=Object.fromEntries(payload.fields.map((field:string,i:number)=>[field,row[i]])) as Match;match.venue_relationship=classifyVenue(match,db);return match;});setMatches(unpacked);setLoading(false);}).catch(e=>{if(active){setLoadError(e instanceof Error?e.message:"Dataset failed to load.");setLoading(false);}});return()=>{active=false;};},[]);
+ useEffect(()=>{let active=true;Promise.all([fetch("/data/matches.json.gz").then(r=>{if(!r.ok||!r.body)throw new Error("Could not load the match dataset.");return new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json();}),fetch("/data/home-grounds.json").then(r=>{if(!r.ok)throw new Error("Could not load the home-ground reference.");return r.json() as Promise<HomeGroundDB>;})]).then(([payload,db])=>{if(!active)return;const unpacked=(payload.rows as unknown[][]).map(row=>{const match=Object.fromEntries(payload.fields.map((field:string,i:number)=>[field,row[i]])) as Match;match.venue_relationship=classifyVenue(match,db);return match;});setMatches(unpacked);setLoading(false);}).catch(e=>{if(active){setLoadError(e instanceof Error?e.message:"Dataset failed to load.");setLoading(false);}});return()=>{active=false;};},[]);
  const selectedMatches=useMemo(()=>matches.filter(m=>mode==="all"||(mode==="covid"?m.is_covid_affected_season:!m.is_covid_affected_season)),[matches,mode]);
  const filteredSeasons=useMemo(()=>seasons.filter(s=>mode==="all"||(mode==="covid"?s.covid:!s.covid)),[mode]);
  const totals=useMemo(()=>({matches:filteredSeasons.reduce((a,s)=>a+s.matches,0),crowds:filteredSeasons.reduce((a,s)=>a+s.announced,0),attendance:filteredSeasons.reduce((a,s)=>a+s.total,0),average:filteredSeasons.reduce((a,s)=>a+s.total,0)/filteredSeasons.reduce((a,s)=>a+s.announced,0)}),[filteredSeasons]);
