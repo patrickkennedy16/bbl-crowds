@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
-import { Activity, ArrowUpRight, CalendarDays, ChevronDown, Database, MapPin, Trophy, Users, Search, Download } from "lucide-react";
+import { Activity, ArrowUpRight, CalendarDays, ChevronDown, Database, MapPin, Trophy, Users, Search, Download, BarChart3 } from "lucide-react";
 import { seasons, audit, recordCrowd } from "./data";
 
 type Match={id:string;season:string;game:string;date:string;match_type:string;home_team:string;away_team:string;winner:string;venue:string;source_venue:string;attendance:number|null;attendance_status:string;is_covid_affected_season:boolean;standard_comparison_eligible:boolean;venue_relationship:string};
